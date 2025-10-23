@@ -19,7 +19,7 @@ let viewMatrix = mat4.create();
 let projMatrix = mat4.create();
 let modelMatrix = mat4.create();
 const axes = new Axes(gl, 1.5); // create an Axes object with the length of axis 1.5
-const texture = loadTexture(gl, true, '../images/textures/woodWall3.png'); // see ../util/texture.js
+const texture = loadTexture(gl, true, '../images/textures/sunrise.jpg'); // see ../util/texture.js
 const cube = new Cube(gl);
 
 // Arcball object
